@@ -182,8 +182,6 @@ This command pipeline does the following:
 - **`|`**: The pipe operator connects the output of one command to the input of another.
 - Pipes allow you to chain multiple commands together, enabling complex data processing in a single command line.
 
-Pipelines are a key feature of Unix-like systems, allowing efficient and modular handling of data between commands.
-
 ## Additional Features
 ### Search Paths
 ### Signal Handling
