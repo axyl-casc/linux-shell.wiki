@@ -1,5 +1,5 @@
-# Basic Requirements
-## Interactive Commandline
+# Shell Functionality
+## Basic Requirements
 The user can enter in commands, and after each command is finished processing the user is again asked again. The user may use a built-in command or run an external command. 
 
 ## Background Jobs
@@ -9,3 +9,7 @@ The user can enter in commands, and after each command is finished processing th
 ## Basic Command Pipelines
 
 ## Additional Features
+
+# Build-in Commmands
+## exit
+This will exit the shell, returning to the parent process. 
