@@ -26,7 +26,7 @@ make
 
 This will compile the code according to the provided `Makefile`.
 
-## Step 4: Run the Program
+# Step 4: Run the Program
 
 Once the program is compiled, you can run it with:
 
