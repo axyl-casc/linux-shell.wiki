@@ -6,4 +6,4 @@ Welcome to the Wiki for the shell program by Axyl Carefoot-Schulz and Kevin Go. 
 
 - [Run Program](run-program)
 - [Shell Features](shell-features)
-- [Shell Files](files)
+- [Shell Files](shell-files)
