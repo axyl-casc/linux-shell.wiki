@@ -124,6 +124,66 @@ cat < files_list.txt
 
 ## Basic Command Pipelines
 
+In the shell, the `|` symbol (pipe) is used to create pipelines, which allow the output of one command to be used as the input for another. This is a powerful way to chain commands together to perform complex tasks.
+
+### Using a Pipe (`|`)
+
+The pipe operator (`|`) connects the output of one command directly to the input of another command. This allows you to process data in stages, where the output of one command is filtered or manipulated by the next.
+
+#### Syntax:
+
+```bash
+command1 | command2
+```
+
+#### Example:
+
+```bash
+ls -l | grep ".txt"
+```
+
+This command lists all files in the current directory (`ls -l`), and then filters the output to show only `.txt` files using `grep ".txt"`.
+
+### Chaining Multiple Commands with Pipes
+
+You can chain multiple commands together using pipes to create more complex workflows.
+
+#### Example:
+
+```bash
+cat file.txt | grep "error" | sort | uniq
+```
+
+This command performs the following operations in sequence:
+1. **`cat file.txt`**: Reads the contents of `file.txt`.
+2. **`grep "error"`**: Filters lines containing the word "error".
+3. **`sort`**: Sorts the filtered lines.
+4. **`uniq`**: Removes duplicate lines.
+
+The output is a sorted list of unique lines that contain the word "error".
+
+### Using Pipes with Standard Input and Output
+
+Pipes connect the **standard output** of one command to the **standard input** of another. This allows for flexible data manipulation, as almost any command that reads from standard input and writes to standard output can be part of a pipeline.
+
+#### Example:
+
+```bash
+ps aux | sort -nrk 3 | head -n 5
+```
+
+This command pipeline does the following:
+1. **`ps aux`**: Lists all running processes.
+2. **`sort -nrk 3`**: Sorts the processes by their CPU usage (column 3), in descending order.
+3. **`head -n 5`**: Displays the top 5 processes with the highest CPU usage.
+
+### Summary
+
+- **`|`**: The pipe operator connects the output of one command to the input of another.
+- Pipes allow you to chain multiple commands together, enabling complex data processing in a single command line.
+
+Pipelines are a key feature of Unix-like systems, allowing efficient and modular handling of data between commands.
+
 ## Additional Features
 ### Search Paths
 ### Signal Handling
