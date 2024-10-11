@@ -9,6 +9,8 @@ The user can enter in commands, and after each command is finished processing th
 ## Basic Command Pipelines
 
 ## Additional Features
+### Search Paths
+### Signal Handling
 
 # Build-in Commmands
 ## exit
