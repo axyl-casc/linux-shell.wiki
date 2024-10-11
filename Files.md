@@ -1,21 +1,20 @@
-## Layout
+# Layout
 Every file listed here has a corresponding .c and .h file, except for the runshell.c, which contains the main() function. 
+# Files
 
-## Files
+## basicio
 
-# basicio
+## memory
 
-# memory
+## parser
 
-# parser
+## process
 
-# process
+## shell
 
-# shell
+## str
 
-# str
+## task
 
-# task
-
-# utils
+## utils
 
