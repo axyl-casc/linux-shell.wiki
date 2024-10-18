@@ -24,58 +24,6 @@ sleep 30 &
 
 This command will run `sleep 30` in the background, allowing the terminal to remain usable during the 30-second sleep.
 
-### Viewing Background Processes
-
-After launching a background task, the shell will return a job number and process ID (PID). You can view the list of jobs running in the background using the `jobs` command.
-
-#### Example:
-
-```bash
-jobs
-```
-
-This will list the currently running background jobs, along with their job number.
-
-## Bringing a Background Task to the Foreground
-
-To bring a background process back to the foreground, you can use the `fg` command followed by the job number.
-
-#### Syntax:
-
-```bash
-fg %job_number
-```
-
-#### Example:
-
-```bash
-fg %1
-```
-
-This brings the first background job back to the foreground.
-
-### Suspending and Resuming Jobs
-
-You can suspend a running foreground job by pressing `Ctrl + Z`, which pauses the process. You can then resume it in the background with the `bg` command.
-
-#### Example:
-
-1. Run a command like `sleep 100` (without `&`).
-2. Press `Ctrl + Z` to suspend it.
-3. Run `bg` to resume it in the background.
-
-#### Commands:
-- **jobs**: Lists all background jobs.
-- **fg %job_number**: Brings a background job to the foreground.
-- **bg %job_number**: Resumes a suspended job in the background.
-
-### Summary
-
-- **`&`**: Runs a command in the background.
-- **`jobs`**: Displays the list of current background jobs.
-- **`fg`**: Brings a background job to the foreground.
-- **`bg`**: Resumes a suspended job in the background.
-
 ## Basic I/O redirection
 
 In this shell, the symbols `<` and `>` are used for input and output redirection respectively. This feature allows you to direct the input or output of a command to or from a file, rather than using the default input/output, which is typically the terminal.
