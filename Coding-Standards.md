@@ -17,6 +17,13 @@ Our team has agreed upon specific coding standards to maintain code consistency,
          // Code block
      }
      ```
+    - Unless there is only one line.
+    - Example: 
+     ```c
+     if (condition)
+         // Code line
+     ```
+ 
 
 3. **Line Length**:  
    - Try to keep lines to **80 characters** to maintain code readability, especially for terminal use.
