@@ -35,5 +35,5 @@ This will compile the code according to the provided `Makefile`.
 Once the program is compiled, you can run it with:
 
 ```bash
-./runshell
+./runshell.out
 ```
