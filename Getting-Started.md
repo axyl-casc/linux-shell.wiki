@@ -7,7 +7,7 @@ Linux shell must be run on a linux system. This is a command-line program design
 Open your terminal and use the following command to clone the repository locally:
 
 ```bash
-git clone https://github.com/ZxNashx/linux-shell
+git clone https://github.com/axyl-casc/linux-shell
 ```
 
 This will download the entire project to your current directory.
